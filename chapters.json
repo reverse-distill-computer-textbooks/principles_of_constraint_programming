@@ -1,0 +1,62 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Constraint programming as a method",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Modeling assignments and choices",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. From a model to a solver",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Exact solvers for selected constraint languages",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Levels of local consistency",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Filters that do not solve every instance",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Scheduling propagation to a fixed point",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Search through constrained decisions",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Putting constraint programming to work",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and source notes",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter questions",
+    "part": "Guide"
+  }
+]
